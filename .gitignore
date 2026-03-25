@@ -1,0 +1,8 @@
+.vs/
+lab9/x64/
+*.user
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.ipch

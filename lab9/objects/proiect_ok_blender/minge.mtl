@@ -1,0 +1,26 @@
+# Blender MTL – fixed for OpenGL
+
+newmtl Black_s
+Ns 96.0
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+
+map_Kd textures/Ball_Black_s_BaseColor.png
+map_Bump textures/Ball_Black_s_Normal.png
+map_Ns textures/Ball_Black_s_Roughness.png
+
+
+newmtl White_s
+Ns 96.0
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+
+map_Kd textures/Ball_White_s_BaseColor.png
+map_Bump textures/Ball_White_s_Normal.png
+map_Ns textures/Ball_White_s_Roughness.png
